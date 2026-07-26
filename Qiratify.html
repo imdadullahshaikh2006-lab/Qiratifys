@@ -1,0 +1,2094 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QIRATIFY</title>
+    <link rel="stylesheet" href="Qiratify.css">
+    <link rel="icon" href="Qiratify.png" type="image/x-icon">
+</head>
+<body class="dark-Mode">
+    <!-- For Header -->
+    <div class="Header">  
+        <div class="Box-Logo">  
+            <img src="Qiratify.png" height="80px">
+            <h1 class="Text">Qiratify</h1>
+            <h3 class="home">Home</h3>
+            <h3 class="Favourit-List">Favourit List
+                (<span id="favCount"></span>)
+            </h3>
+            <h3 class="about-us">About us</h3>
+            <img class="Dark-Light_Mode" src="Dark-Mode.png" height="70px">
+        </div>
+    </div>
+
+    <!-- Favourit List -->
+
+    <div id="favListPage">
+        
+    </div>
+
+    <div id="homePage">
+        <!-- For Main Menu  -->
+        <div class="Menu">
+
+            <!-- For left Menu -->
+            <div class="LeftMenu">
+                <div class="LefttBoxStructure">
+                    <div class="Search-Left">
+                        <div class="search-logo-Left">
+                            <img src="Search.png" width="30px">
+                        </div>
+                        <div class="serach-text-Left">
+                            <input type="text" placeholder="Enter Qari Name...." class="Serach-input-Left">
+                        </div>
+                    </div>
+                    <h3 class="qari" data-qari="Sudais">Sheikh Abdul Rahman Al-Sudais</h3>
+                    <h3 class="qari" data-qari="Suraim">Sheikh Saud Al-Shuraim</h3>
+                    <h3 class="qari" data-qari="Bandar_Balila">Sheikh Bandar Balila</h3>
+                </div>
+            </div>
+
+            <!-- For right Menu  -->
+            <div class="RighttMenu">
+                <div class="RightBoxStructure">
+                    <div class="Search-Right">
+                        <div class="search-logo-Right">
+                            <img src="Search.png" width="30px">
+                        </div>
+                        <div class="serach-text-Right">
+                            <input type="text" placeholder="Enter Surah Name or Number...." class="Serach-input-Right">
+                        </div>
+                    </div>
+                    <div class="First">
+                        <div class="box2" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">01-Sheikh Abdur Rahman Al sudesh Surah Al-Fatiha</h2>
+                            <audio class="audioPlayer" src="Sudesh/Al-Fatiha.mp3"></audio>
+                        </div>
+                        <div class="box2" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">02-Sheikh Abdur Rahman Al sudesh surah Al-Baqrah</h2>
+                            <audio class="audioPlayer" src="Sudesh/Al-Baqrah.mp3"></audio>
+                        </div>
+                        <div class="box2" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">03-Sheikh Abdur Rahman Al sudesh surah Al-'Imran</h2>
+                            <audio class="audioPlayer" src="Sudesh/Al-'Imran.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">04-Sheikh Abdur Rahman Al sudesh Surah An-Nisa'</h2>
+                            <audio class="audioPlayer" src="Sudesh/An-Nisa'.mp3"></audio>
+                        </div>
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">05-Sheikh Abdur Rahman Al sudesh surah Al-Ma'idah</h2>
+                            <audio class="audioPlayer" src="Sudesh/Al-Ma'idah.mp3"></audio>
+                        </div>
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage" >
+                            <h2 class="Text-Sudesh">06-Sheikh Abdur Rahman Al sudesh surah Al-An'am</h2>
+                            <audio class="audioPlayer" src="Sudesh/Al-An'am.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">07-Sheikh Abdur Rahman Al sudesh Surah Al-A'raf</h2>
+                            <audio class="audioPlayer" src="Sudesh/Al-A'raf.mp3"></audio>
+                        </div>
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">08-Sheikh Abdur Rahman Al sudesh surah Al-Anfal</h2>
+                            <audio class="audioPlayer" src="Sudesh/Al-Anfal.mp3"></audio>
+                        </div>
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">09-Sheikh Abdur Rahman Al sudesh surah At-Taubah</h2>
+                            <audio class="audioPlayer" src="Sudesh/At-Taubah.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">10-Sheikh Abdur Rahman Al sudesh Surah Yunus</h2>
+                            <audio class="audioPlayer" src="Sudesh/Yunus.mp3"></audio>
+                        </div>
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">11-Sheikh Abdur Rahman Al sudesh surah Hud</h2>
+                            <audio class="audioPlayer" src="Sudesh/Hud.mp3"></audio>
+                        </div>
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">12-Sheikh Abdur Rahman Al sudesh surah Yusuf</h2>
+                            <audio class="audioPlayer" src="Sudesh/Yusuf.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">13-Sheikh Abdur Rahman Al sudesh Surah Ar-Ra'd</h2>
+                            <audio class="audioPlayer" src="Sudesh/Ar-Ra'd.mp3"></audio>
+                        </div>
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">14-Sheikh Abdur Rahman Al sudesh surah Ibrahim</h2>
+                            <audio class="audioPlayer" src="Sudesh/Ibrahim.mp3"></audio>
+                        </div>
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">15-Sheikh Abdur Rahman Al sudesh surah Al-Hijr</h2>
+                            <audio class="audioPlayer" src="Sudesh/Al-Hijr.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">16-Sheikh Abdur Rahman Al sudesh Surah An-Nahl</h2>
+                            <audio class="audioPlayer" src="Sudesh/An-Nahl.mp3"></audio>
+                        </div>
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">17-Sheikh Abdur Rahman Al sudesh surah Al-Isra</h2>
+                            <audio class="audioPlayer" src="Sudesh/Al-Isra.mp3"></audio>
+                        </div>
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">18-Sheikh Abdur Rahman Al sudesh surah Al-Kahf</h2>
+                            <audio class="audioPlayer" src="Sudesh/Al-Kahf.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">19-Sheikh Abdur Rahman Al sudesh Surah Maryam</h2>
+                            <audio class="audioPlayer" src="Sudesh/Maryam.mp3"></audio>
+                        </div>
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">20-Sheikh Abdur Rahman Al sudesh surah Ta-Ha</h2>
+                            <audio class="audioPlayer" src="Sudesh/Ta-Ha.mp3"></audio>
+                        </div>
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">21-Sheikh Abdur Rahman Al sudesh surah Al-Anbiya'</h2>
+                            <audio class="audioPlayer" src="Sudesh/Al-Anbiya'.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">22-Sheikh Abdur Rahman Al sudesh Surah Al-Hajj</h2>
+                            <audio class="audioPlayer" src="Sudesh/Al-Hajj.mp3"></audio>
+                        </div>
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">23-Sheikh Abdur Rahman Al sudesh surah Al-Mu'minun</h2>
+                            <audio class="audioPlayer" src="Sudesh/Al-Mu'minun.mp3"></audio>
+                        </div>
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">24-Sheikh Abdur Rahman Al sudesh surah An-Nur</h2>
+                            <audio class="audioPlayer" src="Sudesh/An-Nur.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">25-Sheikh Abdur Rahman Al sudesh Surah Al-Furqan</h2>
+                            <audio class="audioPlayer" src="Sudesh/Al-Furqan.mp3"></audio>
+                        </div>
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">26-Sheikh Abdur Rahman Al sudesh surah Ash-shu'ara'</h2>
+                            <audio class="audioPlayer" src="Sudesh/Ash-shu'ara'.mp3"></audio>
+                        </div>
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">27-Sheikh Abdur Rahman Al sudesh surah An-Naml</h2>
+                            <audio class="audioPlayer" src="Sudesh/An-Naml.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">28-Sheikh Abdur Rahman Al sudesh Surah Al-Qasas</h2>
+                            <audio class="audioPlayer" src="Sudesh/Al-Qasas.mp3"></audio>
+                        </div>
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">29-Sheikh Abdur Rahman Al sudesh surah Al-'Ankabut</h2>
+                            <audio class="audioPlayer" src="Sudesh/Al-'Ankabut.mp3"></audio>
+                        </div>
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">30-Sheikh Abdur Rahman Al sudesh surah Ar-Rum</h2>
+                            <audio class="audioPlayer" src="Sudesh/Ar-Rum.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">31-Sheikh Abdur Rahman Al sudesh Surah Luqman</h2>
+                            <audio class="audioPlayer" src="Sudesh/Luqman.mp3"></audio>
+                        </div>
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">32-Sheikh Abdur Rahman Al sudesh surah As-Sajdah</h2>
+                            <audio class="audioPlayer" src="Sudesh/As-Sajdah.mp3"></audio>
+                        </div>
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">33-Sheikh Abdur Rahman Al sudesh surah Al-Ahzab</h2>
+                            <audio class="audioPlayer" src="Sudesh/Al-Ahzab.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">34-Sheikh Abdur Rahman Al sudesh Surah Saba'</h2>
+                            <audio class="audioPlayer" src="Sudesh/Saba'.mp3"></audio>
+                        </div>
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">35-Sheikh Abdur Rahman Al sudesh surah Fatir</h2>
+                            <audio class="audioPlayer" src="Sudesh/Fatir.mp3"></audio>
+                        </div>
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">36-Sheikh Abdur Rahman Al sudesh surah Yasin</h2>
+                            <audio class="audioPlayer" src="Sudesh/Yasin.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">37-Sheikh Abdur Rahman Al sudesh Surah As-Saffat</h2>
+                            <audio class="audioPlayer" src="Sudesh/As-Saffat.mp3"></audio>
+                        </div>
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">38-Sheikh Abdur Rahman Al sudesh surah sad</h2>
+                            <audio class="audioPlayer" src="Sudesh/sad.mp3"></audio>
+                        </div>
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">39-Sheikh Abdur Rahman Al sudesh surah Az-Zumr</h2>
+                            <audio class="audioPlayer" src="Sudesh/Az-Zumr.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">40-Sheikh Abdur Rahman Al sudesh Surah Ghafir</h2>
+                            <audio class="audioPlayer" src="Sudesh/Ghafir.mp3"></audio>
+                        </div>
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">41-Sheikh Abdur Rahman Al sudesh surah Fussilat</h2>
+                            <audio class="audioPlayer" src="Sudesh/Fussilat.mp3"></audio>
+                        </div>
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">42-Sheikh Abdur Rahman Al sudesh surah Ash-Shura</h2>
+                            <audio class="audioPlayer" src="Sudesh/Ash-Shura.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">43-Sheikh Abdur Rahman Al sudesh Surah Az-Zukhruf</h2>
+                            <audio class="audioPlayer" src="Sudesh/Az-Zukhruf.mp3"></audio>
+                        </div>
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">44-Sheikh Abdur Rahman Al sudesh surah Ad-Dhukhan</h2>
+                            <audio class="audioPlayer" src="Sudesh/Ad-Dhukhan.mp3"></audio>
+                        </div>
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">45-Sheikh Abdur Rahman Al sudesh surah Al-jathiyah</h2>
+                            <audio class="audioPlayer" src="Sudesh/Al-jathiyah.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">46-Sheikh Abdur Rahman Al sudesh Surah Al-Ahqaf</h2>
+                            <audio class="audioPlayer" src="Sudesh/Al-Ahqaf.mp3"></audio>
+                        </div>
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">47-Sheikh Abdur Rahman Al sudesh surah Muhammad</h2>
+                            <audio class="audioPlayer" src="Sudesh/Muhammad.mp3"></audio>
+                        </div>
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">48-Sheikh Abdur Rahman Al sudesh surah Al-Fath</h2>
+                            <audio class="audioPlayer" src="Sudesh/Al-Fath.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">49-Sheikh Abdur Rahman Al sudesh Surah Al-Hujurat</h2>
+                            <audio class="audioPlayer" src="Sudesh/Al-Hujurat.mp3"></audio>
+                        </div>
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">50-Sheikh Abdur Rahman Al sudesh surah Qaf</h2>
+                            <audio class="audioPlayer" src="Sudesh/Qaf.mp3"></audio>
+                        </div>
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">51-Sheikh Abdur Rahman Al sudesh surah Ad-Dhariyat</h2>
+                            <audio class="audioPlayer" src="Sudesh/Ad-Dhariyat.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">52-Sheikh Abdur Rahman Al sudesh Surah At-Tur</h2>
+                            <audio class="audioPlayer" src="Sudesh/At-Tur.mp3"></audio>
+                        </div>
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">53-Sheikh Abdur Rahman Al sudesh surah An-Najm</h2>
+                            <audio class="audioPlayer" src="Sudesh/An-Najm.mp3"></audio>
+                        </div>
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">54-Sheikh Abdur Rahman Al sudesh surah Al-Qamar</h2>
+                            <audio class="audioPlayer" src="Sudesh/Al-Qamar.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">55-Sheikh Abdur Rahman Al sudesh Surah Ar-Rahman</h2>
+                            <audio class="audioPlayer" src="Sudesh/Ar-Rahman.mp3"></audio>
+                        </div>
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">56-Sheikh Abdur Rahman Al sudesh surah Al-Waqi'ah</h2>
+                            <audio class="audioPlayer" src="Sudesh/Al-Waqi'ah.mp3"></audio>
+                        </div>
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">57-Sheikh Abdur Rahman Al sudesh surah Al-Hadid</h2>
+                            <audio class="audioPlayer" src="Sudesh/Al-Hadid.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">58-Sheikh Abdur Rahman Al sudesh Surah Al-Mujadilah</h2>
+                            <audio class="audioPlayer" src="Sudesh/Al-Mujadilah.mp3"></audio>
+                        </div>
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">59-Sheikh Abdur Rahman Al sudesh surah Al-Hashr</h2>
+                            <audio class="audioPlayer" src="Sudesh/Al-Hashr.mp3"></audio>
+                        </div>
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">60-Sheikh Abdur Rahman Al sudesh surah Al-Mumtahinah</h2>
+                            <audio class="audioPlayer" src="Sudesh/Al-Mumtahinah.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">61-Sheikh Abdur Rahman Al sudesh Surah As-Saff</h2>
+                            <audio class="audioPlayer" src="Sudesh/As-Saff.mp3"></audio>
+                        </div>
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">62-Sheikh Abdur Rahman Al sudesh surah Al-Jumu'ah</h2>
+                            <audio class="audioPlayer" src="Sudesh/Al-Jumu'ah.mp3"></audio>
+                        </div>
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">63-Sheikh Abdur Rahman Al sudesh surah Al-Munafiqun</h2>
+                            <audio class="audioPlayer" src="Sudesh/Al-Munafiqun.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">64-Sheikh Abdur Rahman Al sudesh Surah At-Taghabun</h2>
+                            <audio class="audioPlayer" src="Sudesh/At-Taghabun.mp3"></audio>
+                        </div>
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">65-Sheikh Abdur Rahman Al sudesh surah At-Talaq</h2>
+                            <audio class="audioPlayer" src="Sudesh/At-Talaq.mp3"></audio>
+                        </div>
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">66-Sheikh Abdur Rahman Al sudesh surah At-Tahrim</h2>
+                            <audio class="audioPlayer" src="Sudesh/At-Tahrim.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">67-Sheikh Abdur Rahman Al sudesh Surah Al-Mulk</h2>
+                            <audio class="audioPlayer" src="Sudesh/Al-Mulk.mp3"></audio>
+                        </div>
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">68-Sheikh Abdur Rahman Al sudesh surah Al-Qalam</h2>
+                            <audio class="audioPlayer" src="Sudesh/Al-Qalam.mp3"></audio>
+                        </div>
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">69-Sheikh Abdur Rahman Al sudesh surah Al-Haqqah</h2>
+                            <audio class="audioPlayer" src="Sudesh/Al-Haqqah.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">70-Sheikh Abdur Rahman Al sudesh Surah Al-Ma'arij</h2>
+                            <audio class="audioPlayer" src="Sudesh/Al-Ma'arij.mp3"></audio>
+                        </div>
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">71-Sheikh Abdur Rahman Al sudesh surah Nuh</h2>
+                            <audio class="audioPlayer" src="Sudesh/Nuh.mp3"></audio>
+                        </div>
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">72-Sheikh Abdur Rahman Al sudesh surah Al-Jinn</h2>
+                            <audio class="audioPlayer" src="Sudesh/Al-Jinn.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">73-Sheikh Abdur Rahman Al sudesh Surah Al-Muzzammil</h2>
+                            <audio class="audioPlayer" src="Sudesh/Al-Muzzammil.mp3"></audio>
+                        </div>
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">74-Sheikh Abdur Rahman Al sudesh surah Al-Muddaththir</h2>
+                            <audio class="audioPlayer" src="Sudesh/Al-Muddaththir.mp3"></audio>
+                        </div>
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">75-Sheikh Abdur Rahman Al sudesh surah Al-Qiyamah</h2>
+                            <audio class="audioPlayer" src="Sudesh/Al-Qiyamah.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">76-Sheikh Abdur Rahman Al sudesh Surah Al-Insan</h2>
+                            <audio class="audioPlayer" src="Sudesh/Al-Insan.mp3"></audio>
+                        </div>
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">77-Sheikh Abdur Rahman Al sudesh surah Al-Mursalat</h2>
+                            <audio class="audioPlayer" src="Sudesh/Al-Mursalat.mp3"></audio>
+                        </div>
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">78-Sheikh Abdur Rahman Al sudesh surah An-Naba'</h2>
+                            <audio class="audioPlayer" src="Sudesh/Yasin.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">79-Sheikh Abdur Rahman Al sudesh Surah An-Nazi'at</h2>
+                            <audio class="audioPlayer" src="Sudesh/An-Nazi'at.mp3"></audio>
+                        </div>
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">80-Sheikh Abdur Rahman Al sudesh surah 'Abasa</h2>
+                            <audio class="audioPlayer" src="Sudesh/'Abasa.mp3"></audio>
+                        </div>
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">81-Sheikh Abdur Rahman Al sudesh surah At-Takwir</h2>
+                            <audio class="audioPlayer" src="Sudesh/At-Takwir.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">82-Sheikh Abdur Rahman Al sudesh Surah Al-Infitar</h2>
+                            <audio class="audioPlayer" src="Sudesh/Al-Infitar.mp3"></audio>
+                        </div>
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">83-Sheikh Abdur Rahman Al sudesh surah Al-Mutaffin</h2>
+                            <audio class="audioPlayer" src="Sudesh/Al-Mutaffin.mp3"></audio>
+                        </div>
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">84-Sheikh Abdur Rahman Al sudesh surah Al-Inshiqaq</h2>
+                            <audio class="audioPlayer" src="Sudesh/Al-Inshiqaq.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">85-Sheikh Abdur Rahman Al sudesh Surah Al-Buruj</h2>
+                            <audio class="audioPlayer" src="Sudesh/Al-Buruj.mp3"></audio>
+                        </div>
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">86-Sheikh Abdur Rahman Al sudesh surah At-Tariq</h2>
+                            <audio class="audioPlayer" src="Sudesh/At-Tariq.mp3"></audio>
+                        </div>
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">87-Sheikh Abdur Rahman Al sudesh surah Al-A'la</h2>
+                            <audio class="audioPlayer" src="Sudesh/Al-A'la.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">88-Sheikh Abdur Rahman Al sudesh Surah Al-Ghashiyah</h2>
+                            <audio class="audioPlayer" src="Sudesh/Al-Ghashiyah.mp3"></audio>
+                        </div>
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">89-Sheikh Abdur Rahman Al sudesh surah Al-Fajr</h2>
+                            <audio class="audioPlayer" src="Sudesh/Al-Fajr.mp3"></audio>
+                        </div>
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">90-Sheikh Abdur Rahman Al sudesh surah Al-Balad</h2>
+                            <audio class="audioPlayer" src="Sudesh/Ar-Rum.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">91-Sheikh Abdur Rahman Al sudesh Surah Ash-Shams</h2>
+                            <audio class="audioPlayer" src="Sudesh/Ash-Shams.mp3"></audio>
+                        </div>
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">92-Sheikh Abdur Rahman Al sudesh surah Al-Lail</h2>
+                            <audio class="audioPlayer" src="Sudesh/Al-Lail.mp3"></audio>
+                        </div>
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">93-Sheikh Abdur Rahman Al sudesh surah Ad-Duha</h2>
+                            <audio class="audioPlayer" src="Sudesh/Ad-Duha.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">94-Sheikh Abdur Rahman Al sudesh Surah Ash-Sharh</h2>
+                            <audio class="audioPlayer" src="Sudesh/Ash-Sharh.mp3"></audio>
+                        </div>
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">95-Sheikh Abdur Rahman Al sudesh surah At-Tin</h2>
+                            <audio class="audioPlayer" src="Sudesh/At-Tin.mp3"></audio>
+                        </div>
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">96-Sheikh Abdur Rahman Al sudesh surah Al-'Alaq</h2>
+                            <audio class="audioPlayer" src="Sudesh/Al-'Alaq.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">97-Sheikh Abdur Rahman Al sudesh Surah Al-Qadr</h2>
+                            <audio class="audioPlayer" src="Sudesh/Al-Qadr.mp3"></audio>
+                        </div>
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">98-Sheikh Abdur Rahman Al sudesh surah Al-Bayyinah</h2>
+                            <audio class="audioPlayer" src="Sudesh/Al-Bayyinah.mp3"></audio>
+                        </div>
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">99-Sheikh Abdur Rahman Al sudesh surah Al-Zilzal</h2>
+                            <audio class="audioPlayer" src="Sudesh/Al-Zilzal.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">100-Sheikh Abdur Rahman Al sudesh Surah Al-'Aadiyat</h2>
+                            <audio class="audioPlayer" src="Sudesh/Al-'Aadiyat.mp3"></audio>
+                        </div>
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">101-Sheikh Abdur Rahman Al sudesh surah Al-Qariah</h2>
+                            <audio class="audioPlayer" src="Sudesh/Al-Qariah.mp3"></audio>
+                        </div>
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">102-Sheikh Abdur Rahman Al sudesh surah At-Takathur</h2>
+                            <audio class="audioPlayer" src="Sudesh/At-Takathur.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">103-Sheikh Abdur Rahman Al sudesh Surah Al-'Asr</h2>
+                            <audio class="audioPlayer" src="Sudesh/Al-'Asr.mp3"></audio>
+                        </div>
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">104-Sheikh Abdur Rahman Al sudesh surah Al-Humazah</h2>
+                            <audio class="audioPlayer" src="Sudesh/Al-Humazah.mp3"></audio>
+                        </div>
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">105-Sheikh Abdur Rahman Al sudesh surah Al-Fil</h2>
+                            <audio class="audioPlayer" src="Sudesh/Al-Fil.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">106-Sheikh Abdur Rahman Al sudesh Surah Quraish</h2>
+                            <audio class="audioPlayer" src="Sudesh/Quraish.mp3"></audio>
+                        </div>
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">107-Sheikh Abdur Rahman Al sudesh surah Al-Ma'un</h2>
+                            <audio class="audioPlayer" src="Sudesh/Al-Ma'un.mp3"></audio>
+                        </div>
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">108-Sheikh Abdur Rahman Al sudesh surah Al-Kauthar</h2>
+                            <audio class="audioPlayer" src="Sudesh/Al-Kauthar.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">109-Sheikh Abdur Rahman Al sudesh Surah Al-Kafirun</h2>
+                            <audio class="audioPlayer" src="Sudesh/Al-Kafirun.mp3"></audio>
+                        </div>
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">110-Sheikh Abdur Rahman Al sudesh surah An-Nasr</h2>
+                            <audio class="audioPlayer" src="Sudesh/An-Nasr.mp3"></audio>
+                        </div>
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">111-Sheikh Abdur Rahman Al sudesh surah Al-Masad</h2>
+                            <audio class="audioPlayer" src="Sudesh/Al-Masad.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">112-Sheikh Abdur Rahman Al sudesh Surah Al-Ikhlas</h2>
+                            <audio class="audioPlayer" src="Sudesh/Al-Ikhlas.mp3"></audio>
+                        </div>
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">113-Sheikh Abdur Rahman Al sudesh surah Al-Falaq</h2>
+                            <audio class="audioPlayer" src="Sudesh/Al-Falaq.mp3"></audio>
+                        </div>
+                        <div class="box1" data-qari="Sudais">
+                            <img src="Sudesh.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">114-Sheikh Abdur Rahman Al sudesh surah An-Nas</h2>
+                            <audio class="audioPlayer" src="Sudesh/An-Nas.mp3"></audio>
+                        </div>
+                    </div>
+
+                    <!-- Saud al-suraim -->
+
+                    <div class="First">
+                        <div class="box2" class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">01-Sheikh Saud Al Suraim surah Al-Fatiha</h2>
+                            <audio class="audioPlayer" src="Suraim/001.mp3"></audio>
+                        </div>
+                        <div class="box2" class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">02-Sheikh Saud Al Suraim surah Al-Baqrah</h2>
+                            <audio class="audioPlayer" src="Suraim/002.mp3"></audio>
+                        </div>
+                        <div class="box2" class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">03-Sheikh Saud Al Suraim surah Al-'Imran</h2>
+                            <audio class="audioPlayer" src="Suraim/003.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                        <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage" data-qari="Suadis">
+                            <h2 class="Text-Sudesh">04-Sheikh Saud Al Suraim Surah An-Nisa'</h2>
+                            <audio class="audioPlayer" src="Suraim/004.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage" data-qari="Suadis">
+                            <h2 class="Text-Sudesh">05-Sheikh Saud Al Suraim surah Al-Ma'idah</h2>
+                            <audio class="audioPlayer" src="Suraim/005.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage" >
+                            <h2 class="Text-Sudesh">06-Sheikh Saud Al Suraim surah Al-An'am</h2>
+                            <audio class="audioPlayer" src="Suraim/006.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                       <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">07-Sheikh Saud Al Suraim Surah Al-A'raf</h2>
+                            <audio class="audioPlayer" src="Suraim/007.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">08-Sheikh Saud Al Suraim surah Al-Anfal</h2>
+                            <audio class="audioPlayer" src="Suraim/008.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">09-Sheikh Saud Al Suraim surah At-Taubah</h2>
+                            <audio class="audioPlayer" src="Suraim/009.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                       <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">10-Sheikh Saud Al Suraim Surah Yunus</h2>
+                            <audio class="audioPlayer" src="Suraim/010.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">11-Sheikh Saud Al Suraim surah Hud</h2>
+                            <audio class="audioPlayer" src="Suraim/011.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">12-Sheikh Saud Al Suraim surah Yusuf</h2>
+                            <audio class="audioPlayer" src="Suraim/012.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                       <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">13-Sheikh Saud Al Suraim Surah Ar-Ra'd</h2>
+                            <audio class="audioPlayer" src="Suraim/013.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">14-Sheikh Saud Al Suraim surah Ibrahim</h2>
+                            <audio class="audioPlayer" src="Suraim/014.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">15-Sheikh Saud Al Suraim surah Al-Hijr</h2>
+                            <audio class="audioPlayer" src="Suraim/015.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                       <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">16-Sheikh Saud Al Suraim Surah An-Nahl</h2>
+                            <audio class="audioPlayer" src="Suraim/016.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">17-Sheikh Saud Al Suraim surah Al-Isra</h2>
+                            <audio class="audioPlayer" src="Suraim/017.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">18-Sheikh Saud Al Suraim surah Al-Kahf</h2>
+                            <audio class="audioPlayer" src="Suraim/018.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                       <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">19-Sheikh Saud Al Suraim Surah Maryam</h2>
+                            <audio class="audioPlayer" src="Suraim/019.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">20-Sheikh Saud Al Suraim surah Ta-Ha</h2>
+                            <audio class="audioPlayer" src="Suraim/020.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">21-Sheikh Saud Al Suraim surah Al-Anbiya'</h2>
+                            <audio class="audioPlayer" src="Suraim/021.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                       <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">22-Sheikh Saud Al Suraim Surah Al-Hajj</h2>
+                            <audio class="audioPlayer" src="Suraim/022.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">23-Sheikh Saud Al Suraim surah Al-Mu'minun</h2>
+                            <audio class="audioPlayer" src="Suraim/023.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">24-Sheikh Saud Al Suraim surah An-Nur</h2>
+                            <audio class="audioPlayer" src="Suraim/024.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                       <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">25-Sheikh Saud Al Suraim Surah Al-Furqan</h2>
+                            <audio class="audioPlayer" src="Suraim/025.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">26-Sheikh Saud Al Suraim surah Ash-shu'ara'</h2>
+                            <audio class="audioPlayer" src="Suraim/026.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">27-Sheikh Saud Al Suraim surah An-Naml</h2>
+                            <audio class="audioPlayer" src="Suraim/027.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                       <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">28-Sheikh Saud Al Suraim Surah Al-Qasas</h2>
+                            <audio class="audioPlayer" src="Suraim/028.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">29-Sheikh Saud Al Suraim surah Al-'Ankabut</h2>
+                            <audio class="audioPlayer" src="Suraim/029.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">30-Sheikh Saud Al Suraim surah Ar-Rum</h2>
+                            <audio class="audioPlayer" src="Suraim/030.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                       <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">31-Sheikh Saud Al Suraim Surah Luqman</h2>
+                            <audio class="audioPlayer" src="Suraim/031.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">32-Sheikh Saud Al Suraim surah As-Sajdah</h2>
+                            <audio class="audioPlayer" src="Suraim/032.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">33-Sheikh Saud Al Suraim surah Al-Ahzab</h2>
+                            <audio class="audioPlayer" src="Suraim/033.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                       <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">34-Sheikh Saud Al Suraim Surah Saba'</h2>
+                            <audio class="audioPlayer" src="Suraim/034.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">35-Sheikh Saud Al Suraim surah Fatir</h2>
+                            <audio class="audioPlayer" src="Suraim/035.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">36-Sheikh Saud Al Suraim surah Yasin</h2>
+                            <audio class="audioPlayer" src="Suraim/036.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                       <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">37-Sheikh Saud Al Suraim Surah As-Saffat</h2>
+                            <audio class="audioPlayer" src="Suraim/037.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">38-Sheikh Saud Al Suraim surah sad</h2>
+                            <audio class="audioPlayer" src="Suraim/038.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">39-Sheikh Saud Al Suraim surah Az-Zumr</h2>
+                            <audio class="audioPlayer" src="Suraim/039.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                       <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">40-Sheikh Saud Al Suraim Surah Ghafir</h2>
+                            <audio class="audioPlayer" src="Suraim/040.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">41-Sheikh Saud Al Suraim surah Fussilat</h2>
+                            <audio class="audioPlayer" src="Suraim/041.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">42-Sheikh Saud Al Suraim surah Ash-Shura</h2>
+                            <audio class="audioPlayer" src="Suraim/042.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                       <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">43-Sheikh Saud Al Suraim Surah Az-Zukhruf</h2>
+                            <audio class="audioPlayer" src="Suraim/043.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">44-Sheikh Saud Al Suraim surah Ad-Dhukhan</h2>
+                            <audio class="audioPlayer" src="Suraim/044.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">45-Sheikh Saud Al Suraim surah Al-jathiyah</h2>
+                            <audio class="audioPlayer" src="Suraim/045.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                       <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">46-Sheikh Saud Al Suraim Surah Al-Ahqaf</h2>
+                            <audio class="audioPlayer" src="Suraim/046.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">47-Sheikh Saud Al Suraim surah Muhammad</h2>
+                            <audio class="audioPlayer" src="Suraim/047.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">48-Sheikh Saud Al Suraim surah Al-Fath</h2>
+                            <audio class="audioPlayer" src="Suraim/048.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                       <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">49-Sheikh Saud Al Suraim Surah Al-Hujurat</h2>
+                            <audio class="audioPlayer" src="Suraim/049.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">50-Sheikh Saud Al Suraim surah Qaf</h2>
+                            <audio class="audioPlayer" src="Suraim/050.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">51-Sheikh Saud Al Suraim surah Ad-Dhariyat</h2>
+                            <audio class="audioPlayer" src="Suraim/051.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                       <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">52-Sheikh Saud Al Suraim Surah At-Tur</h2>
+                            <audio class="audioPlayer" src="Suraim/052.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">53-Sheikh Saud Al Suraim surah An-Najm</h2>
+                            <audio class="audioPlayer" src="Suraim/053.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">54-Sheikh Saud Al Suraim surah Al-Qamar</h2>
+                            <audio class="audioPlayer" src="Suraim/054.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                       <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">55-Sheikh Saud Al Suraim Surah Ar-Rahman</h2>
+                            <audio class="audioPlayer" src="Suraim/055.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">56-Sheikh Saud Al Suraim surah Al-Waqi'ah</h2>
+                            <audio class="audioPlayer" src="Suraim/056.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">57-Sheikh Saud Al Suraim surah Al-Hadid</h2>
+                            <audio class="audioPlayer" src="Suraim/057.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                       <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">58-Sheikh Saud Al Suraim Surah Al-Mujadilah</h2>
+                            <audio class="audioPlayer" src="Suraim/058.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">59-Sheikh Saud Al Suraim surah Al-Hashr</h2>
+                            <audio class="audioPlayer" src="Suraim/059.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">60-Sheikh Saud Al Suraim surah Al-Mumtahinah</h2>
+                            <audio class="audioPlayer" src="Suraim/060.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                       <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">61-Sheikh Saud Al Suraim Surah As-Saff</h2>
+                            <audio class="audioPlayer" src="Suraim/061.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">62-Sheikh Saud Al Suraim surah Al-Jumu'ah</h2>
+                            <audio class="audioPlayer" src="Suraim/062.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">63-Sheikh Saud Al Suraim surah Al-Munafiqun</h2>
+                            <audio class="audioPlayer" src="Suraim/063.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                       <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">64-Sheikh Saud Al Suraim Surah At-Taghabun</h2>
+                            <audio class="audioPlayer" src="Suraim/064.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">65-Sheikh Saud Al Suraim surah At-Talaq</h2>
+                            <audio class="audioPlayer" src="Suraim/065.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">66-Sheikh Saud Al Suraim surah At-Tahrim</h2>
+                            <audio class="audioPlayer" src="Suraim/066.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                       <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">67-Sheikh Saud Al Suraim Surah Al-Mulk</h2>
+                            <audio class="audioPlayer" src="Suraim/067.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">68-Sheikh Saud Al Suraim surah Al-Qalam</h2>
+                            <audio class="audioPlayer" src="Suraim/068.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">69-Sheikh Saud Al Suraim surah Al-Haqqah</h2>
+                            <audio class="audioPlayer" src="Suraim/069.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                       <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">70-Sheikh Saud Al Suraim Surah Al-Ma'arij</h2>
+                            <audio class="audioPlayer" src="Suraim/070.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">71-Sheikh Saud Al Suraim surah Nuh</h2>
+                            <audio class="audioPlayer" src="Suraim/071.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">72-Sheikh Saud Al Suraim surah Al-Jinn</h2>
+                            <audio class="audioPlayer" src="Suraim/072.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                       <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">73-Sheikh Saud Al Suraim Surah Al-Muzzammil</h2>
+                            <audio class="audioPlayer" src="Suraim/073.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">74-Sheikh Saud Al Suraim surah Al-Muddaththir</h2>
+                            <audio class="audioPlayer" src="Suraim/074.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">75-Sheikh Saud Al Suraim surah Al-Qiyamah</h2>
+                            <audio class="audioPlayer" src="Suraim/075.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                       <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">76-Sheikh Saud Al Suraim Surah Al-Insan</h2>
+                            <audio class="audioPlayer" src="Suraim/076.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">77-Sheikh Saud Al Suraim surah Al-Mursalat</h2>
+                            <audio class="audioPlayer" src="Suraim/077.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">78-Sheikh Saud Al Suraim surah An-Naba'</h2>
+                            <audio class="audioPlayer" src="Suraim/078.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                       <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">79-Sheikh Saud Al Suraim Surah An-Nazi'at</h2>
+                            <audio class="audioPlayer" src="Suraim/079.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">80-Sheikh Saud Al Suraim surah 'Abasa</h2>
+                            <audio class="audioPlayer" src="Suraim/080.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">81-Sheikh Saud Al Suraim surah At-Takwir</h2>
+                            <audio class="audioPlayer" src="Suraim/081.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                       <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">82-Sheikh Saud Al Suraim Surah Al-Infitar</h2>
+                            <audio class="audioPlayer" src="Suraim/082.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">83-Sheikh Saud Al Suraim surah Al-Mutaffin</h2>
+                            <audio class="audioPlayer" src="Suraim/083.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">84-Sheikh Saud Al Suraim surah Al-Inshiqaq</h2>
+                            <audio class="audioPlayer" src="Suraim/084.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                       <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">85-Sheikh Saud Al Suraim Surah Al-Buruj</h2>
+                            <audio class="audioPlayer" src="Suraim/085.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">86-Sheikh Saud Al Suraim surah At-Tariq</h2>
+                            <audio class="audioPlayer" src="Suraim/086.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">87-Sheikh Saud Al Suraim surah Al-A'la</h2>
+                            <audio class="audioPlayer" src="Suraim/087.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                       <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">88-Sheikh Saud Al Suraim Surah Al-Ghashiyah</h2>
+                            <audio class="audioPlayer" src="Suraim/088.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">89-Sheikh Saud Al Suraim surah Al-Fajr</h2>
+                            <audio class="audioPlayer" src="Suraim/089.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">90-Sheikh Saud Al Suraim surah Al-Balad</h2>
+                            <audio class="audioPlayer" src="Suraim/090.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                       <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">91-Sheikh Saud Al Suraim Surah Ash-Shams</h2>
+                            <audio class="audioPlayer" src="Suraim/091.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">92-Sheikh Saud Al Suraim surah Al-Lail</h2>
+                            <audio class="audioPlayer" src="Suraim/092.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">93-Sheikh Saud Al Suraim surah Ad-Duha</h2>
+                            <audio class="audioPlayer" src="Suraim/093.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                       <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">94-Sheikh Saud Al Suraim Surah Ash-Sharh</h2>
+                            <audio class="audioPlayer" src="Suraim/094.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">95-Sheikh Saud Al Suraim surah At-Tin</h2>
+                            <audio class="audioPlayer" src="Suraim/095.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">96-Sheikh Saud Al Suraim surah Al-'Alaq</h2>
+                            <audio class="audioPlayer" src="Suraim/096.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                       <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">97-Sheikh Saud Al Suraim Surah Al-Qadr</h2>
+                            <audio class="audioPlayer" src="Suraim/097.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">98-Sheikh Saud Al Suraim surah Al-Bayyinah</h2>
+                            <audio class="audioPlayer" src="Suraim/098.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">99-Sheikh Saud Al Suraim surah Al-Zilzal</h2>
+                            <audio class="audioPlayer" src="Suraim/099.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                       <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">100-Sheikh Saud Al Suraim Surah Al-'Aadiyat</h2>
+                            <audio class="audioPlayer" src="Suraim/100.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">101-Sheikh Saud Al Suraim surah Al-Qariah</h2>
+                            <audio class="audioPlayer" src="Suraim/101.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">102-Sheikh Saud Al Suraim surah At-Takathur</h2>
+                            <audio class="audioPlayer" src="Suraim/102.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                       <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">103-Sheikh Saud Al Suraim Surah Al-'Asr</h2>
+                            <audio class="audioPlayer" src="Suraim/103.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">104-Sheikh Saud Al Suraim surah Al-Humazah</h2>
+                            <audio class="audioPlayer" src="Suraim/104.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">105-Sheikh Saud Al Suraim surah Al-Fil</h2>
+                            <audio class="audioPlayer" src="Suraim/105.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                       <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">106-Sheikh Saud Al Suraim Surah Quraish</h2>
+                            <audio class="audioPlayer" src="Suraim/106.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">107-Sheikh Saud Al Suraim surah Al-Ma'un</h2>
+                            <audio class="audioPlayer" src="Suraim/107.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">108-Sheikh Saud Al Suraim surah Al-Kauthar</h2>
+                            <audio class="audioPlayer" src="Suraim/108.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                       <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">109-Sheikh Saud Al Suraim Surah Al-Kafirun</h2>
+                            <audio class="audioPlayer" src="Suraim/109.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">110-Sheikh Saud Al Suraim surah An-Nasr</h2>
+                            <audio class="audioPlayer" src="Suraim/110.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">111-Sheikh Saud Al Suraim surah Al-Masad</h2>
+                            <audio class="audioPlayer" src="Suraim/111.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                       <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">112-Sheikh Saud Al Suraim Surah Al-Ikhlas</h2>
+                            <audio class="audioPlayer" src="Suraim/112.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">113-Sheikh Saud Al Suraim surah Al-Falaq</h2>
+                            <audio class="audioPlayer" src="Suraim/113.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Suraim">
+                            <img src="Suraim.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">114-Sheikh Saud Al Suraim surah An-Nas</h2>
+                            <audio class="audioPlayer" src="Suraim/114.mp3"></audio>
+                        </div>
+                    </div>
+
+
+                    <!-- Sheikh Bandar Balila -->
+
+                    <div class="First">
+                        <div class="box2" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">01-Sheikh Bandar Balila surah Al-Fatiha</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/001.mp3"></audio>
+                        </div>
+                        <div class="box2" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">02-Sheikh Bandar Balila surah Al-Baqrah</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/002.mp3"></audio>
+                        </div>
+                        <div class="box2" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">03-Sheikh Bandar Balila surah Al-'Imran</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/003.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                        <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage" data-qari="Suadis">
+                            <h2 class="Text-Sudesh">04-Sheikh Bandar Balila Surah An-Nisa'</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/004.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage" data-qari="Suadis">
+                            <h2 class="Text-Sudesh">05-Sheikh Bandar Balila surah Al-Ma'idah</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/005.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage" >
+                            <h2 class="Text-Sudesh">06-Sheikh Bandar Balila surah Al-An'am</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/006.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                       <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">07-Sheikh Bandar Balila Surah Al-A'raf</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/007.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">08-Sheikh Bandar Balila surah Al-Anfal</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/008.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">09-Sheikh Bandar Balila surah At-Taubah</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/009.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                       <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">10-Sheikh Bandar Balila Surah Yunus</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/010.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">11-Sheikh Bandar Balila surah Hud</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/011.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">12-Sheikh Bandar Balila surah Yusuf</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/012.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                       <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">13-Sheikh Bandar Balila Surah Ar-Ra'd</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/013.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">14-Sheikh Bandar Balila surah Ibrahim</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/014.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">15-Sheikh Bandar Balila surah Al-Hijr</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/015.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                       <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">16-Sheikh Bandar Balila Surah An-Nahl</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/016.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">17-Sheikh Bandar Balila surah Al-Isra</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/017.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">18-Sheikh Bandar Balila surah Al-Kahf</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/018.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                       <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">19-Sheikh Bandar Balila Surah Maryam</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/019.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">20-Sheikh Bandar Balila surah Ta-Ha</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/020.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">21-Sheikh Bandar Balila surah Al-Anbiya'</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/021.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                       <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">22-Sheikh Bandar Balila Surah Al-Hajj</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/022.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">23-Sheikh Bandar Balila surah Al-Mu'minun</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/023.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">24-Sheikh Bandar Balila surah An-Nur</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/024.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                       <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">25-Sheikh Bandar Balila Surah Al-Furqan</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/025.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">26-Sheikh Bandar Balila surah Ash-shu'ara'</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/026.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">27-Sheikh Bandar Balila surah An-Naml</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/027.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                       <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">28-Sheikh Bandar Balila Surah Al-Qasas</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/028.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">29-Sheikh Bandar Balila surah Al-'Ankabut</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/029.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">30-Sheikh Bandar Balila surah Ar-Rum</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/030.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                       <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">31-Sheikh Bandar Balila Surah Luqman</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/031.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">32-Sheikh Bandar Balila surah As-Sajdah</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/032.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">33-Sheikh Bandar Balila surah Al-Ahzab</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/033.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                       <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">34-Sheikh Bandar Balila Surah Saba'</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/034.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">35-Sheikh Bandar Balila surah Fatir</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/035.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">36-Sheikh Bandar Balila surah Yasin</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/036.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                       <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">37-Sheikh Bandar Balila Surah As-Saffat</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/037.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">38-Sheikh Bandar Balila surah sad</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/038.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">39-Sheikh Bandar Balila surah Az-Zumr</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/039.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                       <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">40-Sheikh Bandar Balila Surah Ghafir</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/040.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">41-Sheikh Bandar Balila surah Fussilat</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/041.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">42-Sheikh Bandar Balila surah Ash-Shura</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/042.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                       <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">43-Sheikh Bandar Balila Surah Az-Zukhruf</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/043.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">44-Sheikh Bandar Balila surah Ad-Dhukhan</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/044.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">45-Sheikh Bandar Balila surah Al-jathiyah</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/045.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                       <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">46-Sheikh Bandar Balila Surah Al-Ahqaf</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/046.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">47-Sheikh Bandar Balila surah Muhammad</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/047.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">48-Sheikh Bandar Balila surah Al-Fath</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/048.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                       <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">49-Sheikh Bandar Balila Surah Al-Hujurat</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/049.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">50-Sheikh Bandar Balila surah Qaf</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/050.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">51-Sheikh Bandar Balila surah Ad-Dhariyat</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/051.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                       <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">52-Sheikh Bandar Balila Surah At-Tur</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/052.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">53-Sheikh Bandar Balila surah An-Najm</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/053.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">54-Sheikh Bandar Balila surah Al-Qamar</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/054.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                       <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">55-Sheikh Bandar Balila Surah Ar-Rahman</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/055.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">56-Sheikh Bandar Balila surah Al-Waqi'ah</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/056.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">57-Sheikh Bandar Balila surah Al-Hadid</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/057.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                       <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">58-Sheikh Bandar Balila Surah Al-Mujadilah</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/058.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">59-Sheikh Bandar Balila surah Al-Hashr</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/059.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">60-Sheikh Bandar Balila surah Al-Mumtahinah</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/060.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                       <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">61-Sheikh Bandar Balila Surah As-Saff</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/061.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">62-Sheikh Bandar Balila surah Al-Jumu'ah</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/062.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">63-Sheikh Bandar Balila surah Al-Munafiqun</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/063.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                       <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">64-Sheikh Bandar Balila Surah At-Taghabun</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/064.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">65-Sheikh Bandar Balila surah At-Talaq</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/065.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">66-Sheikh Bandar Balila surah At-Tahrim</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/066.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                       <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">67-Sheikh Bandar Balila Surah Al-Mulk</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/067.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">68-Sheikh Bandar Balila surah Al-Qalam</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/068.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">69-Sheikh Bandar Balila surah Al-Haqqah</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/069.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                       <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">70-Sheikh Bandar Balila Surah Al-Ma'arij</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/070.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">71-Sheikh Bandar Balila surah Nuh</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/071.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">72-Sheikh Bandar Balila surah Al-Jinn</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/072.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                       <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">73-Sheikh Bandar Balila Surah Al-Muzzammil</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/073.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">74-Sheikh Bandar Balila surah Al-Muddaththir</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/074.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">75-Sheikh Bandar Balila surah Al-Qiyamah</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/075.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                       <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">76-Sheikh Bandar Balila Surah Al-Insan</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/076.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">77-Sheikh Bandar Balila surah Al-Mursalat</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/077.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">78-Sheikh Bandar Balila surah An-Naba'</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/078.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                       <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">79-Sheikh Bandar Balila Surah An-Nazi'at</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/079.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">80-Sheikh Bandar Balila surah 'Abasa</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/080.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">81-Sheikh Bandar Balila surah At-Takwir</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/081.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                       <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">82-Sheikh Bandar Balila Surah Al-Infitar</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/082.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">83-Sheikh Bandar Balila surah Al-Mutaffin</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/083.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">84-Sheikh Bandar Balila surah Al-Inshiqaq</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/084.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                       <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">85-Sheikh Bandar Balila Surah Al-Buruj</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/085.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">86-Sheikh Bandar Balila surah At-Tariq</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/086.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">87-Sheikh Bandar Balila surah Al-A'la</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/087.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                       <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">88-Sheikh Bandar Balila Surah Al-Ghashiyah</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/088.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">89-Sheikh Bandar Balila surah Al-Fajr</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/089.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">90-Sheikh Bandar Balila surah Al-Balad</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/090.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                       <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">91-Sheikh Bandar Balila Surah Ash-Shams</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/091.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">92-Sheikh Bandar Balila surah Al-Lail</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/092.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">93-Sheikh Bandar Balila surah Ad-Duha</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/093.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                       <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">94-Sheikh Bandar Balila Surah Ash-Sharh</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/094.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">95-Sheikh Bandar Balila surah At-Tin</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/095.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">96-Sheikh Bandar Balila surah Al-'Alaq</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/096.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                       <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">97-Sheikh Bandar Balila Surah Al-Qadr</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/097.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">98-Sheikh Bandar Balila surah Al-Bayyinah</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/098.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">99-Sheikh Bandar Balila surah Al-Zilzal</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/099.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                       <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">100-Sheikh Bandar Balila Surah Al-'Aadiyat</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/100.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">101-Sheikh Bandar Balila surah Al-Qariah</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/101.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">102-Sheikh Bandar Balila surah At-Takathur</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/102.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                       <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">103-Sheikh Bandar Balila Surah Al-'Asr</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/103.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">104-Sheikh Bandar Balila surah Al-Humazah</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/104.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">105-Sheikh Bandar Balila surah Al-Fil</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/105.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                       <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">106-Sheikh Bandar Balila Surah Quraish</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/106.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">107-Sheikh Bandar Balila surah Al-Ma'un</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/107.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">108-Sheikh Bandar Balila surah Al-Kauthar</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/108.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                       <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">109-Sheikh Bandar Balila Surah Al-Kafirun</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/109.mp3"></audio>
+                        </div>
+                       <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">110-Sheikh Bandar Balila surah An-Nasr</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/110.mp3"></audio>
+                        </div>
+                        <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">111-Sheikh Bandar Balila surah Al-Masad</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/111.mp3"></audio>
+                        </div>
+                    </div>
+                    <div class="First">
+                       <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">112-Sheikh Bandar Balila Surah Al-Ikhlas</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/112.mp3"></audio>
+                        </div>
+                        <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">113-Sheikh Bandar Balila surah Al-Falaq</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/113.mp3"></audio>
+                        </div>
+                        <div class="box1" data-qari="Bandar_Balila">
+                            <img src="Bandar_Balila.png" class="QiratImage">
+                            <h2 class="Text-Sudesh">114-Sheikh Bandar Balila surah An-Nas</h2>
+                            <audio class="audioPlayer" src="Bandar_Balila/114.mp3"></audio>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- For Footer  -->
+
+    <div class="FooterPage">
+        <div class="Footer">
+            <div class="Footer-Lender">
+                <img class="Ft-Image" src="Sudesh.png">
+                <h2 class="ft-Surah">Surah Number 01</h2>
+                <h3 class="Ft-Text">Sheikh Abdur Rahman Al sudesh</h3>
+                <p class="Surah">Surah Al-Fatiha</p>
+            </div>
+            <div class="FooterBoxStructure">
+                <div class="controler">
+                    <img src="Back-Ten-Seond.png" height="30px" id="Back-Ten-Seond">
+                    <img src="Previous.png" height="30px" id="Previous">
+                    <img src="Play.png" height="30px" id="Play">
+                    <img src="Next.png" height="30px" id="Next">
+                    <img src="Forword-Ten-Second.png" height="30px" id="Forword-Ten-Second">
+                </div>
+            </div>
+            <div class="Footer-style">
+                <p class="firstP">00:00:00</p>
+                <input type="range" value="0" min="0" max="100" class="Range-Footer">
+                <p class="secondp">00:00:00</p>
+            </div>
+            <div class="Ft-Speaker">
+                <img class="speaker" src="Speaker.png" height="34px">
+                <input class="speakr-range" type="range" value="100">
+            </div>
+            <div class="Ft-Heart">
+                <img class="Heart" src="Heart.png" height="30px">
+            </div>
+        </div>            
+    </div>
+
+    <!-- About us vala container -->
+
+    <div id="AboutUsPage">
+        <div class="B1">
+            <h1 class="About-Qiratify">About Qiratify</h1>
+            <h3 class="P1">Welcome to <strong>Qiratify</strong>, a platform dedicated to bringing the
+            beautiful recitations of the Holy Quran closer to everyone.<br>
+            Our mission is to provide an easy, clean, and enjoyable listening experience
+            for Quran lovers around the world.</h3>
+
+            <h3 class="P2">With Qiratify, you can explore recitations from renowned Qaris, search for your
+            favorite reciters, create a personalized <br> favorites list, and listen anytime,
+            anywhere.</h3>
+        </div>
+        
+        <div class="B2">
+            <h1 class="About-Mission">Our Mission</h1>
+            <h3 class="P3">We aim to make Quran recitations accessible to everyone through a simple,
+            modern, and user-friendly platform that helps people connect with the
+            words of <strong>Allah</strong>.</h3>
+            <h3 class="P7">Our goal is to inspire people to listen to the Quran regularly, discover
+            beautiful recitations from different Qaris, and strengthen their connection
+            with the Holy Quran in their daily lives.</h3>
+        </div>
+        
+        <div class="B3">
+            <h1 class="Feuture">Features</h1>
+              <h3 class="P4">High-quality Quran recitations</h3>
+              <h3>Multiple famous Qaris</h3>
+              <h3>Easy search functionality</h3>
+              <h3>Favorites playlist</h3>
+              <h3>Mobile and desktop friendly design</h3>
+        </div>
+        
+        <div class="B4">
+            <h1 class="Thx">Thank You</h1>
+            <h3 class="P5">Thank you for using Qiratify. We pray that this platform becomes a source of
+            benefit and inspiration for everyone who listens to the Quran.Your support and feedback help 
+            us improve Qiratify and serve the Quran community better every day.</h3>
+            <h3 class="P6">May Allah accept our efforts and make Qiratify a means 
+            of spreading the beauty of Quran recitation around the world. 🤍📖</h3>
+        </div>
+    </div>
+    
+    <script src="Qiratify.js"></script>
+
+</body>
+</html>

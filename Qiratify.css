@@ -1,0 +1,572 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+body{
+    background-color: black;
+    color:white;
+}
+
+/* For Header */
+
+.Box-Logo{
+    background-color: black;
+    border: 1px solid rgb(135, 127, 127);
+    height: 100px;
+    width: 1366px;
+    box-shadow: 0 0 10px gray;
+    display: flex;
+    position: fixed;
+    z-index: 1;
+}
+.Text{
+    display:inline-block;
+    margin-left:10px;
+    margin-top:23px;
+}
+.Qiratify-image{
+    height: 20px;
+}
+.home{
+    cursor: pointer;
+    color: white;
+    margin-left: 20px;
+    border: none;
+    font-size: 30px;
+    height: 40px;
+    width: 100px;
+    margin-top: 25px;
+    border-radius: 20px;
+}
+.home:hover{
+    color: gray;
+}
+.about-us{
+    cursor: pointer;
+    color: white;
+    margin-left: 20px;
+    border: none;
+    font-size: 30px;
+    height: 40px;
+    width: 130px;
+    margin-top: 25px;
+    border-radius: 20px;
+} 
+.about-us:hover{
+    color: gray;
+}
+.Favourit-List{
+    cursor: pointer;
+    color: white;
+    margin-left: 20px;
+    border: none;
+    font-size: 30px;
+    height: 40px;
+    width: 240px;
+    margin-top: 25px;
+    border-radius: 20px;
+    
+}
+.Favourit-List:hover{
+    color: gray;
+}
+
+/* Menu  */
+
+.Menu{
+    display: flex;
+}
+
+/* For Left side Menu  */
+
+.LefttBoxStructure{
+    box-shadow: 0 0 10px gray;
+    border: 1px solid rgb(135, 127, 127);
+    height: 500px;
+    width: 350px;
+    overflow-y: auto;
+    margin-top: 100px;
+    position: absolute;
+}
+.LefttBoxStructure::-webkit-scrollbar{
+    display: none;
+}
+.Search-Left{
+    background: transparent;
+    opacity: 0.9;
+    background-color: rgba(74, 64, 64, 1);
+    cursor: pointer;
+    display: flex;
+    border: 1px solid gray;
+    margin-top: 18px;
+    width: 300px;
+    margin-left: 15px;
+    height: 40px;
+    background: rgb(72, 69, 69);
+    border-radius: 50px;
+}
+.search-logo-Left{
+    margin-top:5px;
+    margin-left: 17px;
+}
+.serach-text-Left{
+    margin-left:17px;
+    margin-top:12px;
+    border: none;
+    color: white;
+}
+.Serach-input-Left{
+    background-color: rgba(0,0,0,0);
+    opacity: 0.9;    
+    font-size: 15px;
+    color:white;
+    border: none;
+    outline: none;
+}
+.Serach-input-Left::placeholder{
+    color:white;
+    font-size: 17px;
+}
+.qari{
+    font-family: 'Times New Roman', Times, serif;    
+    cursor: pointer;
+    margin-left: 20px;
+    border: 2px solid gray;
+    box-shadow: 0 0 10px #00ff88;
+    border-radius: 30px;
+    margin-top: 25px;
+    height: 45px;
+    margin-right: 25px;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.qari:hover{
+    border-color: white;
+}
+.qari::before{
+    border-color: gray;
+}
+
+
+
+/* For Right side Menu  */
+
+.RightBoxStructure{
+    border: 1px solid rgb(135, 127, 127);
+    box-shadow: 0 0 10px gray;
+    height: 500px;
+    width: 1013px;
+    overflow-y: auto;
+    position: absolute;
+    margin-left: 350px;
+    top: 100px;
+}
+.RightBoxStructure::-webkit-scrollbar{
+    display: none;
+}
+.Search-Right{
+    z-index: 2;
+    position: fixed;
+    cursor: pointer;
+    display: flex;
+    border: 1px solid gray;
+    margin-top: 18px;
+    width: 900px;
+    margin-left: 50px;
+    height: 40px;
+    background: transparent;
+    opacity: 0.9;
+    background-color: rgba(74, 64, 64, 1);
+    border-radius: 50px;
+}
+.search-logo-Right{
+    margin-top:5px;
+    margin-left: 17px;
+}
+.serach-text-Right{
+    margin-left:17px;
+    margin-top:12px;
+    border: none;
+    color: white;
+}
+.Serach-input-Right{
+    background-color: rgba(0,0,0,0);
+    opacity: 0.9;
+    font-size: 15px;
+    color:white;
+    border: none;
+    outline: none;
+    width: 250px;
+}
+.Serach-input-Right::placeholder{
+    color:white;
+    font-size: 17px;
+}
+.First{
+    display: flex;
+    justify-content: space-around;
+}
+.box1{
+    font-family: 'Times New Roman', Times, serif;
+    text-shadow: #00ff88;
+    cursor: pointer;
+    height: 240px;
+    width: 200px;
+    border: 3px solid gray;
+    margin-top: 35px;
+    border-radius: 15px;
+    box-shadow: 0px 0px 15px #00ff88;
+    background-color: rgb(101, 61, 61);
+    color: black;
+    position: relative;
+    overflow: hidden;
+}
+.box1 img{
+    height: 170px; 
+    width: 192px;
+    border-radius: 12px 12px 0px 0px;
+}
+.box2{
+    font-family: 'Times New Roman', Times, serif;    
+    cursor: pointer;
+    height: 240px;
+    width: 200px;
+    border: 3px solid gray;
+    margin-top: 80px;
+    border-radius: 15px;
+    box-shadow: 0px 0px 15px #00ff88;
+    background-color: rgb(101, 61, 61);
+    color: black;
+    position: relative;
+    overflow: hidden;
+}
+.box2 img{
+    height: 170px; 
+    width: 192px;
+    border-radius: 12px 12px 0px 0px;
+}
+.box1:hover,
+.box2:hover{
+    animation: movingShadow 1.5s linear infinite;
+}
+
+@keyframes movingShadow{
+    0%{
+        box-shadow: 8px 0 15px red;
+    }
+
+    25%{
+        box-shadow: 0 8px 15px blue;
+    }
+
+    50%{
+        box-shadow: -8px 0 15px yellow;
+    }
+
+    75%{
+        box-shadow: 0 -8px 15px lime;
+    }
+
+    100%{
+        box-shadow: 8px 0 15px red;
+    }
+}
+.Text-Sudesh{
+    font-size: 17px;
+    text-align: center;
+}
+
+/* Footer  */
+
+.Footer{
+    box-shadow: 0 0 10px gray;
+    background-color: black;
+    opacity: 0.9;
+    display: fixed;
+    border: 1px solid rgb(135, 127, 127);
+    height: 130px;
+    width: 1366px;
+    position: fixed;
+    bottom: 0;
+}
+.FooterBoxStructure{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 15px;
+    margin-left: 70px;
+}
+.controler{
+    top:10px;
+    margin-top: 17px;
+    display: flex;
+    margin-bottom: 20px;
+}
+#Back-Ten-Seond{
+    display: inline-block;
+    cursor: pointer;
+}
+#Previous{
+    display: inline-block;
+    cursor: pointer;
+    margin-left: 7px;
+}
+#Play{
+    display: inline-block;
+    cursor: pointer;
+    margin-left: 7px;
+}
+#Next{
+    display: inline-block;
+    cursor: pointer;
+    margin-left: 7px;
+}
+#Forword-Ten-Second{
+    display: inline-block;
+    cursor: pointer;
+    margin-left: 7px;
+}
+.Range-Footer{
+    margin-left: 0px;
+    cursor: pointer;
+    width: 420px;
+}
+.Footer-style{
+    display: inline-block;
+    display: flex;
+    margin-left: 450px;
+}
+.firstP{
+    margin-right: 10px;
+}
+.secondp{
+    margin-left: 10px;
+}
+.Ft-Image{
+    position: absolute;
+    left:20px;
+    left : 10px;
+    height: 100px;
+    width: 100px;
+    margin-left: 35px;
+    margin-top: 10px;
+    border: 2px solid white;
+    border-radius: 15px;
+    box-shadow: 0 0 10px #00ff88;
+}
+.ft-Surah{
+    font-family: 'Times New Roman', Times, serif;
+    position: absolute;
+    margin-left: 160px;
+    margin-top: 20px;
+    text-shadow: 2px 2px 5px green;
+}
+.Ft-Text{
+    font-family: 'Times New Roman', Times, serif;
+    position: absolute;
+    margin-left: 160px;
+    margin-top: 50px;
+    text-shadow: 2px 2px 5px green;
+}
+.Surah{
+    font-family: 'Times New Roman', Times, serif;    
+    position: absolute;
+    margin-left: 160px;
+    margin-top: 75px;
+    text-shadow: 2px 2px 5px green;
+}
+.speaker{
+    position: absolute;
+    right: 120px;
+    bottom: 15px;
+}
+.speakr-range{
+    cursor: pointer;
+    position: absolute;
+    right: 20px;
+    width: 100px;
+    bottom: 20px;
+}
+.Heart{
+    cursor: pointer;
+    position: absolute;
+    right: 20px;
+    bottom: 80px;
+}
+
+/* ABout Page  */
+#AboutUsPage{
+    position: absolute;
+    margin-top: 110px;
+    text-align: center;
+}
+.B1{
+    height: 440px;
+    width: 300px;
+    border: 1px solid white;
+    margin-left: 20px;
+    margin-top: 10px;
+    box-shadow: 0 0 10px #00ff88;
+    border-radius: 30px;
+}
+.About-Qiratify{
+    margin-top: 10px;
+    text-decoration: underline;
+}
+.P1{
+    margin-top: 15px;
+}
+.P2{
+    margin-top: 25px;
+}
+.B2{
+    position: absolute;
+    top: 0px;
+    left: 320px;
+    height: 220px;
+    width: 700px;
+    border: 1px solid white;
+    margin-left: 20px;
+    margin-top: 15px;
+    box-shadow: 0 0 10px #00ff88;
+    border-radius: 30px;
+}
+.About-Mission{
+    text-decoration: underline;
+    margin-top: 10px;
+}
+.P3{
+    margin-top: 10px;
+}
+.P7{
+    margin-top: 10px;
+}
+.B3{
+    list-style-type:none;
+    position: absolute;
+    top: 250px;
+    left: 320px;
+    height: 190px;
+    width: 700px;
+    border: 1px solid white;
+    margin-left: 22px;
+    margin-top: 15px;
+    box-shadow: 0 0 10px #00ff88;
+    border-radius: 30px;
+}
+.Feuture{
+    margin-top: 10px;
+    text-decoration: underline;
+}
+.P4{
+    margin-top: 15px;
+}
+.B4{
+    position: absolute;
+    top: 0px;
+    left: 1035px;
+    height: 440px;
+    width: 300px;
+    border: 1px solid white;
+    margin-left: 22px;
+    margin-top: 15px;
+    box-shadow: 0 0 10px #00ff88;
+    border-radius: 30px;
+}
+.Thx{
+    margin-top: 10px;
+    text-decoration: underline;
+}
+.P5{
+    margin-top: 15px;
+}
+.P6{
+    margin-top: 15px;
+}
+
+/* For Favourit List  */
+
+#favListPage{
+    position: absolute;
+    display: flex;
+    flex-wrap: wrap;
+    gap:15px;
+    width: auto;
+    border: 2px solid black;
+    margin-top: 100px ;
+}
+.SurahJs{
+    text-align: center;
+    font-weight: bold; 
+}
+.First{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+.fav-item{
+    font-family: 'Times New Roman', Times, serif;
+    text-shadow: #00ff88;
+    cursor: pointer;
+    height: 240px;
+    width: 200px;
+    border: 3px solid gray;
+    margin-top: 20px;
+    margin-left: 25px;
+    margin-right: 25px;
+    margin-bottom: 25px;
+    border-radius: 15px;
+    box-shadow: 0 0 10px #00ff88;
+    background-color: rgb(101, 61, 61);
+    color: black;
+}
+.fav-item img{
+    height: 170px; 
+    width: 192px;
+    border-radius: 12px 12px 0px 0px;
+}
+
+/* Dark-Light karne ke liye */
+.Dark-Light_Mode{
+    cursor: pointer;
+    position: absolute;
+    right: 50px;
+    top:20px;
+}
+.dark-mode{
+    background-color: white;
+    color:black;
+}
+.dark-mode .Box-Logo,
+.dark-mode .LefttBoxStructure,
+.dark-mode .home,
+.dark-mode .about-us,
+.dark-mode .Favourit-List,
+.dark-mode .RightBoxStructure,
+.dark-mode .Footer{
+    background-color: white;
+    color: black;
+}
+.dark-mode .box2{
+    background-color: coral;
+}
+.dark-mode .box1{
+    background-color: coral;
+}
+.dark-mode #favListPage{
+    background-color: white;
+    color:black;
+}
+.dark-mode .controler img,
+.dark-mode .speaker,
+.dark-mode .Heart {
+    filter: invert();
+}
+.dark-mode #favListPage{
+    border: 2px solid white;
+}
+
